@@ -1,0 +1,40 @@
+# Unity generalt mappak
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+
+# ML-Agents tanitasi eredmenyek (nagyok). A vegso .onnx modellt masold az Assets/Models mappaba!
+Assets/Training/results/
+Assets/Training/results.meta
+Assets/ML-Agents/
+Assets/ML-Agents.meta
+
+# Unity automatikus jelenet-mentesei (osszeomlas utan)
+Assets/_Recovery/
+Assets/_Recovery.meta
+
+# Egyeb
+README.md
+*.apk
+*.aab
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
